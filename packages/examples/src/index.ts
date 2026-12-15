@@ -20,6 +20,7 @@ import ganttDiagram from './examples/gantt.ts';
 import timelineDiagram from './examples/timeline.ts';
 import quadrantChart from './examples/quadrant-chart.ts';
 import packetDiagram from './examples/packet.ts';
+import memorymapDiagram from './examples/memorymap.ts';
 import blockDiagram from './examples/block.ts';
 import treemapDiagram from './examples/treemap.ts';
 import usecaseDiagram from './examples/usecase.ts';
@@ -57,6 +58,7 @@ export const diagramData: DiagramMetadata[] = [
   timelineDiagram,
   quadrantChart,
   packetDiagram,
+  memorymapDiagram,
   blockDiagram,
   treemapDiagram,
   usecaseDiagram,

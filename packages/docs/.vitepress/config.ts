@@ -222,6 +222,7 @@ function sidebarSyntax() {
             syntaxItem('Ishikawa', 'ishikawa'),
             { text: 'JSON & YAML <span class="VPBadge tip">New</span>', link: '/syntax/json' },
             syntaxItem('Kanban', 'kanban'),
+            syntaxItem('Memory Map', 'memorymap'),
             syntaxItem('Mindmaps', 'mindmap'),
             syntaxItem('Packet', 'packet'),
             syntaxItem('Pie Chart', 'pie'),

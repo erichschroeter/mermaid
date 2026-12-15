@@ -29,6 +29,7 @@ Agents: the `release-beta` skill (`.claude/skills/release-beta/SKILL.md`) walks 
 | `@mermaid-js/diagram-ishikawa` | The Ishikawa (fishbone) diagram plugin (SVG and text; `ishikawa`, `ishikawa-beta`). | with `mermaid/slim` |
 | `@mermaid-js/diagram-json` | The JSON diagram plugin (SVG; `json`, `json-beta`, `yaml`, `yaml-beta`). | with `mermaid/slim` |
 | `@mermaid-js/diagram-kanban` | The kanban board plugin (SVG; `kanban`). | with `mermaid/slim` |
+| `@mermaid-js/diagram-memorymap` | The memory map diagram plugin (SVG; `memorymap-beta`). | with `mermaid/slim` |
 | `@mermaid-js/diagram-mindmap` | The mindmap plugin (SVG, and text output from `/ascii`; `mindmap`). | with `mermaid/slim` |
 | `@mermaid-js/diagram-packet` | The packet diagram plugin (SVG, and text output from `/ascii`; `packet`, `packet-beta`). | with `mermaid/slim` |
 | `@mermaid-js/diagram-pie` | The pie chart plugin (SVG, and text output from `/ascii`; `pie`). | with `mermaid/slim` |

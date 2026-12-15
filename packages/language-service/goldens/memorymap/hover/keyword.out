@@ -1,0 +1,5 @@
+@ 3:6  sec|tion "Boot"
+  3:3-3:10 "section"
+  | **`section`**
+  |
+  | `section "text"` adds a section to a group or section.

@@ -1,0 +1,6 @@
+memorymap-beta:keyword
+vertical:keyword
+group:keyword
+"0x0000":string
+section:keyword
+"Boot":string

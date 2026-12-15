@@ -39,6 +39,7 @@
   c4beta property (object) 3:3-3:5 "se" -> "c4beta:\n    "
   sankey property (object) 3:3-3:5 "se" -> "sankey:\n    "
   packet property (object) 3:3-3:5 "se" -> "packet:\n    "
+  memorymap property (object) 3:3-3:5 "se" -> "memorymap:\n    "
   block property (object) 3:3-3:5 "se" -> "block:\n    "
   eventmodeling property (object) 3:3-3:5 "se" -> "eventmodeling:\n    "
   treeView property (object) 3:3-3:5 "se" -> "treeView:\n    "

@@ -362,6 +362,9 @@ importers:
       '@mermaid-js/diagram-kanban':
         specifier: workspace:^
         version: link:../diagram-kanban
+      '@mermaid-js/diagram-memorymap':
+        specifier: workspace:^
+        version: link:../diagram-memorymap
       '@mermaid-js/diagram-mindmap':
         specifier: workspace:^
         version: link:../diagram-mindmap
@@ -521,6 +524,9 @@ importers:
       '@mermaid-js/diagram-kanban':
         specifier: workspace:^
         version: link:../diagram-kanban
+      '@mermaid-js/diagram-memorymap':
+        specifier: workspace:^
+        version: link:../diagram-memorymap
       '@mermaid-js/diagram-mindmap':
         specifier: workspace:^
         version: link:../diagram-mindmap
@@ -893,6 +899,15 @@ importers:
         specifier: workspace:^
         version: link:../shared
 
+  packages/diagram-memorymap:
+    devDependencies:
+      '@mermaid-js/core':
+        specifier: workspace:^
+        version: link:../core
+      '@mermaid-js/shared':
+        specifier: workspace:^
+        version: link:../shared
+
   packages/diagram-mindmap:
     devDependencies:
       '@mermaid-js/core':
@@ -1114,6 +1129,9 @@ importers:
       '@mermaid-js/diagram-kanban':
         specifier: workspace:*
         version: link:../diagram-kanban
+      '@mermaid-js/diagram-memorymap':
+        specifier: workspace:*
+        version: link:../diagram-memorymap
       '@mermaid-js/diagram-mindmap':
         specifier: workspace:*
         version: link:../diagram-mindmap
@@ -1256,6 +1274,9 @@ importers:
       '@mermaid-js/diagram-kanban':
         specifier: workspace:*
         version: link:../diagram-kanban
+      '@mermaid-js/diagram-memorymap':
+        specifier: workspace:*
+        version: link:../diagram-memorymap
       '@mermaid-js/diagram-mindmap':
         specifier: workspace:*
         version: link:../diagram-mindmap
@@ -1548,6 +1569,9 @@ importers:
       '@mermaid-js/diagram-kanban':
         specifier: workspace:*
         version: link:../diagram-kanban
+      '@mermaid-js/diagram-memorymap':
+        specifier: workspace:*
+        version: link:../diagram-memorymap
       '@mermaid-js/diagram-mindmap':
         specifier: workspace:*
         version: link:../diagram-mindmap
@@ -1829,6 +1853,9 @@ importers:
       '@mermaid-js/diagram-kanban':
         specifier: workspace:^
         version: link:../../packages/diagram-kanban
+      '@mermaid-js/diagram-memorymap':
+        specifier: workspace:^
+        version: link:../../packages/diagram-memorymap
       '@mermaid-js/diagram-mindmap':
         specifier: workspace:^
         version: link:../../packages/diagram-mindmap

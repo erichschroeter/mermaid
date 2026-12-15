@@ -50,6 +50,7 @@ export const MONARCH_HIGHLIGHTERS: Readonly<Record<FirstPartyFacetId, MonarchHig
   journey: { load: () => import('./generated/journey.monarch.js').then((m) => m.default) },
   json: { load: () => import('./generated/json.monarch.js').then((m) => m.default) },
   kanban: { load: () => import('./generated/kanban.monarch.js').then((m) => m.default) },
+  memorymap: { load: () => import('./generated/memorymap.monarch.js').then((m) => m.default) },
   mindmap: { load: () => import('./generated/mindmap.monarch.js').then((m) => m.default) },
   packet: { load: () => import('./generated/packet.monarch.js').then((m) => m.default) },
   pie: { load: () => import('./generated/pie.monarch.js').then((m) => m.default) },

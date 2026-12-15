@@ -1,0 +1,53 @@
+(** Memory maps describe literal labels and nested sections, not calculated addresses. Each
+statement occupies one line. Indentation determines ownership and is validated by the parser. *)
+
+@lexer
+
+(** `memorymap-beta` starts a memory map. *)
+HEADER             /memorymap-beta(?![\w-])/ :keyword ;
+(** `vertical` grows the map downwards. *)
+VERTICAL           /vertical(?![\w-])/ :keyword ;
+(** `horizontal` grows the map to the right. *)
+HORIZONTAL         /horizontal(?![\w-])/ :keyword ;
+(** `group "label"` begins a group with an entry label. *)
+GROUP              /group(?![\w-])/ :keyword ;
+(** `section "text"` adds a section to a group or section. *)
+SECTION            /section(?![\w-])/ :keyword ;
+(** `label "text"` adds an entry label to a section. *)
+LABEL              /label(?![\w-])/ :keyword ;
+(** `note "text"` adds a note to its owner. *)
+NOTE               /note(?![\w-])/ :keyword ;
+(** `noteStyle "properties"` styles the owner's note. *)
+NOTE_STYLE         /noteStyle(?![\w-])/ :keyword ;
+(** `style "properties"` styles the owner. *)
+STYLE              /style(?![\w-])/ :keyword ;
+(** A quoted JSON string; use `\n` for a line break. *)
+STRING             /"(?:[^"\\\r\n]|\\[^\r\n])*"/ :string ;
+(** `accTitle: ...` sets the accessible title. *)
+ACC_TITLE          /accTitle:[^\r\n]*/ :keyword ;
+(** `accDescr: ...` or `accDescr { ... }` sets the accessible description. *)
+ACC_DESCR          /accDescr:[^\r\n]*/ :keyword ;
+ACC_DESCR          /accDescr *\{[\s\S]*?\}/ :keyword ;
+NEWLINE            /\r\n|\r|\n/ ;
+-                  /[ \t]+/ ;
+DIRECTIVE          /%%\{[\s\S]*?\}%%/ :meta ;
+COMMENT            /%%[^\r\n]*/ :comment ;
+EOF                /$/ ;
+
+@trivia
+DIRECTIVE          /%%\{[\s\S]*?\}%%/ :meta ;
+COMMENT            /%%[^\r\n]*/ :comment ;
+
+@grammar
+
+memorymap = { NEWLINE } Header NEWLINE { line NEWLINE } EOF ;
+Header @Header = HEADER [ VERTICAL | HORIZONTAL ] ;
+line = [ Group | Section | Label | Note | NoteStyle | Style | AccTitle | AccDescr ] ;
+Group @Group = GROUP STRING ;
+Section @Section = SECTION [ STRING ] ;
+Label @Label = LABEL STRING ;
+Note @Note = NOTE STRING ;
+NoteStyle @NoteStyle = NOTE_STYLE STRING ;
+Style @Style = STYLE STRING ;
+AccTitle @AccTitle = ACC_TITLE ;
+AccDescr @AccDescr = ACC_DESCR ;

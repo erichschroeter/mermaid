@@ -1312,6 +1312,9 @@ properties:
   packet:
     $ref: '#/$defs/PacketDiagramConfig'
     x-mermaid: { status: honoured, since: 13.0.0 }
+  memorymap:
+    $ref: '#/$defs/MemorymapDiagramConfig'
+    x-mermaid: { status: honoured, since: 13.0.0 }
   block:
     $ref: '#/$defs/BlockDiagramConfig'
     x-mermaid: { status: honoured, since: 13.0.0 }
@@ -5825,6 +5828,116 @@ $defs:
           reason: >-
             A node's entry that fails the colour check is dropped with one `SANKEY_COLOR_INVALID`
             warning, and the node takes its next default colour, where v12 drew it black.
+
+  MemorymapTextStyle:
+    title: Memory Map Text Style
+    type: object
+    properties:
+      color:
+        type: string
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      fontFamily:
+        type: string
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      fontSize:
+        type: number
+        exclusiveMinimum: 0
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      fontWeight:
+        oneOf:
+          - type: string
+            enum: [normal, bold]
+          - type: integer
+            enum: [100, 200, 300, 400, 500, 600, 700, 800, 900]
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      textAlign:
+        type: string
+        enum: [left, center, right]
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      verticalAlign:
+        type: string
+        enum: [top, middle, bottom]
+        x-mermaid: { status: honoured, since: 13.0.0 }
+
+  MemorymapBoxStyle:
+    title: Memory Map Box Style
+    type: object
+    allOf: [{ $ref: '#/$defs/MemorymapTextStyle' }]
+    properties:
+      fill:
+        type: string
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      stroke:
+        type: string
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      strokeWidth:
+        type: number
+        minimum: 0
+        x-mermaid: { status: honoured, since: 13.0.0 }
+
+  MemorymapSectionStyle:
+    title: Memory Map Section Style
+    type: object
+    allOf: [{ $ref: '#/$defs/MemorymapBoxStyle' }]
+    properties:
+      minLength:
+        type: number
+        exclusiveMinimum: 0
+        x-mermaid: { status: honoured, since: 13.0.0 }
+
+  MemorymapDiagramConfig:
+    title: Memory Map Diagram Config
+    type: object
+    unevaluatedProperties: false
+    properties:
+      useMaxWidth:
+        type: boolean
+        default: false
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      crossSize:
+        type: number
+        exclusiveMinimum: 0
+        default: 600
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      wrapWidth:
+        type: number
+        exclusiveMinimum: 0
+        default: 240
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      padding:
+        type: number
+        minimum: 0
+        default: 8
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      laneShares:
+        type: object
+        default: {}
+        x-mermaid: { status: honoured, since: 13.0.0 }
+        properties:
+          label:
+            type: number
+            exclusiveMinimum: 0
+            default: 33
+            x-mermaid: { status: honoured, since: 13.0.0 }
+          section:
+            type: number
+            exclusiveMinimum: 0
+            default: 33
+            x-mermaid: { status: honoured, since: 13.0.0 }
+          note:
+            type: number
+            exclusiveMinimum: 0
+            default: 34
+            x-mermaid: { status: honoured, since: 13.0.0 }
+      groupStyle:
+        $ref: '#/$defs/MemorymapBoxStyle'
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      sectionStyle:
+        $ref: '#/$defs/MemorymapSectionStyle'
+        x-mermaid: { status: honoured, since: 13.0.0 }
+      noteStyle:
+        $ref: '#/$defs/MemorymapTextStyle'
+        x-mermaid: { status: honoured, since: 13.0.0 }
 
   PacketDiagramConfig:
     title: Packet Diagram Config

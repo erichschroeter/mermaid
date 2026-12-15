@@ -267,6 +267,11 @@ const ROWS: readonly FirstPartyEntry[] = [
     load: () => import('@mermaid-js/diagram-zenuml').then((m) => m.zenuml),
     loadAscii: textLoader('zenuml'),
   },
+  {
+    type: 'memorymap',
+    pattern: /^\s*memorymap-beta(?![\w-])/,
+    load: () => import('@mermaid-js/diagram-memorymap').then((m) => m.memorymap),
+  },
 ];
 
 const SVG: readonly string[] = ['svg'];

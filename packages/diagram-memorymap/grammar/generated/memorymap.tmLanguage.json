@@ -1,0 +1,217 @@
+{
+  "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+  "name": "mermaid-memorymap",
+  "scopeName": "source.mermaid-memorymap",
+  "fileTypes": [
+    "mmd",
+    "mermaid"
+  ],
+  "patterns": [
+    {
+      "include": "#front-matter-start"
+    },
+    {
+      "include": "#mode-INITIAL"
+    }
+  ],
+  "repository": {
+    "trivia-0": {
+      "begin": "%%\\{",
+      "end": "\\}%%",
+      "name": "meta.embedded.mermaid-memorymap"
+    },
+    "trivia-1": {
+      "match": "%%[^\\r\\n]*",
+      "name": "comment.line.mermaid-memorymap"
+    },
+    "rule-0": {
+      "match": "memorymap-beta(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-1": {
+      "match": "vertical(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-2": {
+      "match": "horizontal(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-3": {
+      "match": "group(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-4": {
+      "match": "section(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-5": {
+      "match": "label(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-6": {
+      "match": "note(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-7": {
+      "match": "noteStyle(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-8": {
+      "match": "style(?![\\w-])",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-9": {
+      "match": "\"(?:[^\"\\\\\\r\\n]|\\\\[^\\r\\n])*\"",
+      "name": "string.quoted.mermaid-memorymap"
+    },
+    "rule-10": {
+      "match": "accTitle:[^\\r\\n]*",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-11": {
+      "match": "accDescr:[^\\r\\n]*",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-12": {
+      "begin": "accDescr *\\{",
+      "end": "\\}",
+      "name": "keyword.control.mermaid-memorymap"
+    },
+    "rule-13": {
+      "match": "\\r\\n|\\r|\\n"
+    },
+    "rule-14": {
+      "match": "[ \\t]+"
+    },
+    "rule-15": {
+      "begin": "%%\\{",
+      "end": "\\}%%",
+      "name": "meta.embedded.mermaid-memorymap"
+    },
+    "rule-16": {
+      "match": "%%[^\\r\\n]*",
+      "name": "comment.line.mermaid-memorymap"
+    },
+    "mode-INITIAL": {
+      "patterns": [
+        {
+          "include": "#trivia-0"
+        },
+        {
+          "include": "#trivia-1"
+        },
+        {
+          "include": "#rule-0"
+        },
+        {
+          "include": "#rule-1"
+        },
+        {
+          "include": "#rule-2"
+        },
+        {
+          "include": "#rule-3"
+        },
+        {
+          "include": "#rule-4"
+        },
+        {
+          "include": "#rule-5"
+        },
+        {
+          "include": "#rule-6"
+        },
+        {
+          "include": "#rule-7"
+        },
+        {
+          "include": "#rule-8"
+        },
+        {
+          "include": "#rule-9"
+        },
+        {
+          "include": "#rule-10"
+        },
+        {
+          "include": "#rule-11"
+        },
+        {
+          "include": "#rule-12"
+        },
+        {
+          "include": "#rule-13"
+        },
+        {
+          "include": "#rule-14"
+        },
+        {
+          "include": "#rule-15"
+        },
+        {
+          "include": "#rule-16"
+        }
+      ]
+    },
+    "front-matter-start": {
+      "begin": "\\A(?=[^\\S\\n]*(?:---[^\\S\\n]*)?$)",
+      "end": "(?=\\S)",
+      "applyEndPatternLast": 1,
+      "patterns": [
+        {
+          "include": "#front-matter"
+        }
+      ]
+    },
+    "front-matter": {
+      "begin": "(^[^\\S\\n]*---[^\\S\\n]*$)\\n?",
+      "beginCaptures": {
+        "1": {
+          "name": "meta.embedded.mermaid-memorymap"
+        }
+      },
+      "end": "(?!)",
+      "patterns": [
+        {
+          "include": "#front-matter-yaml"
+        }
+      ]
+    },
+    "front-matter-yaml": {
+      "begin": "^(?:([^\\S\\n]*---[^\\S\\n]*$)\\n?|(?=[ \\t\\r]*[^ \\t\\r\\n]))",
+      "beginCaptures": {
+        "1": {
+          "name": "meta.embedded.mermaid-memorymap"
+        }
+      },
+      "end": "(?!)",
+      "patterns": [
+        {
+          "include": "#front-matter-body"
+        },
+        {
+          "match": "#.*",
+          "name": "comment.line.mermaid-memorymap"
+        },
+        {
+          "match": "^[^\\S\\n]*(?:- )?[^\\s#:'\"-][^:#\\n]*(?=:(?:\\s|$))",
+          "name": "variable.other.mermaid-memorymap"
+        }
+      ]
+    },
+    "front-matter-body": {
+      "begin": "^[^\\S\\n]*---[^\\S\\n]*$",
+      "beginCaptures": {
+        "0": {
+          "name": "meta.embedded.mermaid-memorymap"
+        }
+      },
+      "end": "(?!)",
+      "patterns": [
+        {
+          "include": "#mode-INITIAL"
+        }
+      ]
+    }
+  }
+}

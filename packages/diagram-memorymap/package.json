@@ -1,0 +1,65 @@
+{
+  "name": "@mermaid-js/diagram-memorymap",
+  "version": "13.0.0-beta.5",
+  "description": "Memory map diagram plugin for Mermaid.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mermaid-js/mermaid",
+    "directory": "packages/diagram-memorymap"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "mermaid-source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./language": {
+      "mermaid-source": "./src/language.ts",
+      "types": "./dist/language.d.ts",
+      "default": "./dist/language.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "typesVersions": {
+    "*": {
+      "language": [
+        "./dist/language.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@mermaid-js/core": "workspace:*",
+    "@mermaid-js/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@mermaid-js/core": "workspace:^",
+    "@mermaid-js/shared": "workspace:^"
+  },
+  "mermaid": {
+    "plugin": "diagram",
+    "id": "memorymap",
+    "types": [
+      "memorymap"
+    ],
+    "formats": [
+      "svg"
+    ],
+    "export": "memorymap",
+    "language": "./dist/language.js"
+  }
+}

@@ -58,6 +58,7 @@ const NO_PAIR: Readonly<Record<string, string>> = {
   // Keys and values are JSON/YAML data, drawn as written in both modes: nothing it draws is a label.
   json: 'literal JSON data only',
   yaml: 'literal YAML data only',
+  memorymap: 'literal text only; Markdown is not interpreted',
   // Draws the version string and nothing an author writes.
   info: 'no author text',
   // flowchart's plugin and parser with the ELK layout: flowchart's pair covers its labels.

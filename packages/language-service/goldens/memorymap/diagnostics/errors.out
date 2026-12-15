@@ -1,0 +1,1 @@
+4:5-4:21 "style \"fill:red\"" error MEMORYMAP_SYNTAX: memorymap.fill (red) must be a three- or six-digit hex color or none

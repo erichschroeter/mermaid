@@ -306,6 +306,7 @@ c4?: C4DiagramConfig
 c4beta?: C4BetaDiagramConfig
 sankey?: SankeyDiagramConfig
 packet?: PacketDiagramConfig
+memorymap?: MemoryMapDiagramConfig
 block?: BlockDiagramConfig
 eventmodeling?: EventModelingDiagramConfig
 treeView?: TreeViewDiagramConfig
@@ -2695,6 +2696,52 @@ paddingX?: number
  * The vertical padding between the rows.
  */
 paddingY?: number
+}
+/**
+ * This interface was referenced by `MermaidConfig`'s JSON-Schema
+ * via the `definition` "MemorymapDiagramConfig".
+ */
+export interface MemoryMapDiagramConfig {
+useMaxWidth?: boolean
+crossSize?: number
+wrapWidth?: number
+padding?: number
+laneShares?: {
+label?: number
+section?: number
+note?: number
+}
+groupStyle?: MemoryMapBoxStyle
+sectionStyle?: MemoryMapSectionStyle
+noteStyle?: MemoryMapTextStyle
+}
+/**
+ * This interface was referenced by `MermaidConfig`'s JSON-Schema
+ * via the `definition` "MemorymapBoxStyle".
+ */
+export interface MemoryMapBoxStyle extends MemoryMapTextStyle {
+fill?: string
+stroke?: string
+strokeWidth?: number
+}
+/**
+ * This interface was referenced by `MermaidConfig`'s JSON-Schema
+ * via the `definition` "MemorymapTextStyle".
+ */
+export interface MemoryMapTextStyle {
+color?: string
+fontFamily?: string
+fontSize?: number
+fontWeight?: (("normal" | "bold") | (100 | 200 | 300 | 400 | 500 | 600 | 700 | 800 | 900))
+textAlign?: ("left" | "center" | "right")
+verticalAlign?: ("top" | "middle" | "bottom")
+}
+/**
+ * This interface was referenced by `MermaidConfig`'s JSON-Schema
+ * via the `definition` "MemorymapSectionStyle".
+ */
+export interface MemoryMapSectionStyle extends MemoryMapBoxStyle {
+minLength?: number
 }
 /**
  * The object containing configurations specific for block diagrams.

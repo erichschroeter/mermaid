@@ -32,6 +32,7 @@ Markdownish
 markerless
 mermaidchart
 mermaidjs
+memorymap
 mindmap
 mindmaps
 mrtree

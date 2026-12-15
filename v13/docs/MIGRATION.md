@@ -3907,6 +3907,12 @@ an author opts in. See [layout-tala.md](./layout-tala.md).
   grown size (D785). Only TALA grows nodes today; `layered` and ELK draw as before.
 - **Not published yet.** The package ships once its licence is settled (D783).
 
+## Memory maps
+
+The beta memory map diagram is available through the memory map plugin. Invalid
+configuration values use defaults and produce warnings rather than aborting the render.
+Host-configured resource limits apply to groups and sections.
+
 ## Railroad diagram
 
 The four railroad parsers accept v12's four languages (`railroad-beta`, `railroad-ebnf-beta`,

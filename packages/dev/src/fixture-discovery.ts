@@ -52,6 +52,7 @@ export const FIXTURE_FOLDER_TYPES: Readonly<Record<string, readonly string[]>> =
   json: ['json'],
   kanban: ['kanban'],
   katex: ['flowchart-v2'],
+  memorymap: ['memorymap'],
   mindmap: ['mindmap'],
   packet: ['packet'],
   pie: ['pie'],

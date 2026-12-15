@@ -1,0 +1,19 @@
+# How this package plugs into the workspace tools.
+configDefaults: true
+grammars:
+  - type: memorymap
+    title: Memory map diagram syntax
+    kinds:
+      module: parser/tokens.ts
+      object: T
+languageBundle:
+  renderer:
+    - render.ts
+    - layout.ts
+    - memorymapLayout.ts
+    - memorymapBorders.ts
+    - plugin.ts
+    - index.ts
+release:
+  summary: 'The memory map diagram plugin (SVG; `memorymap-beta`).'
+  install: 'with `mermaid/slim`'

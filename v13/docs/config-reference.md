@@ -858,6 +858,48 @@ Keys not listed here produce an "unknown key" warning and are dropped from diagr
 | `packet.paddingX` | number | `5` | honoured (13.0.0) | A negative value, or one that is not a number, falls back to the default with one `PACKET_CONFIG_INVALID` warning (D342); a padding wider than a piece draws it 0 wide, where v12 drew a negative width. | The horizontal padding between the blocks in a row. |
 | `packet.paddingY` | number | `5` | honoured (13.0.0) | A negative value, or one that is not a number, falls back to the default with one `PACKET_CONFIG_INVALID` warning (D342). | The vertical padding between the rows. |
 
+## `memorymap`
+
+| Key | Type | Default | Status | Notes | Description |
+| --- | --- | --- | --- | --- | --- |
+| `memorymap` | object |  | honoured (13.0.0) |  |  |
+| `memorymap.useMaxWidth` | boolean | `false` | honoured (13.0.0) |  |  |
+| `memorymap.crossSize` | number | `600` | honoured (13.0.0) |  |  |
+| `memorymap.wrapWidth` | number | `240` | honoured (13.0.0) |  |  |
+| `memorymap.padding` | number | `8` | honoured (13.0.0) |  |  |
+| `memorymap.laneShares` | object | `{}` | honoured (13.0.0) |  |  |
+| `memorymap.laneShares.label` | number | `33` | honoured (13.0.0) |  |  |
+| `memorymap.laneShares.section` | number | `33` | honoured (13.0.0) |  |  |
+| `memorymap.laneShares.note` | number | `34` | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle` | object |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.color` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.fontFamily` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.fontSize` | number |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.fontWeight` | any |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.textAlign` | "left" \\| "center" \\| "right" |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.verticalAlign` | "top" \\| "middle" \\| "bottom" |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.fill` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.stroke` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.groupStyle.strokeWidth` | number |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle` | object |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.color` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.fontFamily` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.fontSize` | number |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.fontWeight` | any |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.textAlign` | "left" \\| "center" \\| "right" |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.verticalAlign` | "top" \\| "middle" \\| "bottom" |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.fill` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.stroke` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.strokeWidth` | number |  | honoured (13.0.0) |  |  |
+| `memorymap.sectionStyle.minLength` | number |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle` | object |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle.color` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle.fontFamily` | string |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle.fontSize` | number |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle.fontWeight` | any |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle.textAlign` | "left" \\| "center" \\| "right" |  | honoured (13.0.0) |  |  |
+| `memorymap.noteStyle.verticalAlign` | "top" \\| "middle" \\| "bottom" |  | honoured (13.0.0) |  |  |
+
 ## `block`
 
 | Key | Type | Default | Status | Notes | Description |
